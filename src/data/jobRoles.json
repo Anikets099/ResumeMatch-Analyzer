@@ -1,0 +1,50 @@
+[
+  {
+    "id": "java-dev",
+    "title": "Java Developer",
+    "requiredSkills": ["java", "spring boot", "hibernate", "sql", "microservices", "git", "maven", "junit", "docker", "rest api"],
+    "description": "Specializes in building robust backend systems using Java and the Spring ecosystem."
+  },
+  {
+    "id": "python-dev",
+    "title": "Python Developer",
+    "requiredSkills": ["python", "django", "flask", "sql", "rest api", "git", "docker", "aws", "pytest", "celery"],
+    "description": "Develops scalable applications and automation scripts using Python."
+  },
+  {
+    "id": "ai-ml-engineer",
+    "title": "AI/ML Engineer",
+    "requiredSkills": ["python", "machine learning", "deep learning", "pytorch", "tensorflow", "scikit-learn", "sql", "data engineering", "nlp", "computer vision"],
+    "description": "Designs and implements machine learning models and artificial intelligence systems."
+  },
+  {
+    "id": "frontend-dev",
+    "title": "Frontend Developer",
+    "requiredSkills": ["javascript", "typescript", "react", "html", "css", "tailwind css", "next.js", "git", "rest api", "figma"],
+    "description": "Responsible for building the user-facing part of web applications."
+  },
+  {
+    "id": "backend-dev",
+    "title": "Backend Developer",
+    "requiredSkills": ["node.js", "python", "sql", "nosql", "postgresql", "mongodb", "rest api", "graphql", "docker", "git"],
+    "description": "Focuses on server-side logic, databases, and API development."
+  },
+  {
+    "id": "fullstack-dev",
+    "title": "Full Stack Developer",
+    "requiredSkills": ["javascript", "typescript", "react", "node.js", "sql", "rest api", "git", "docker", "aws", "html", "css"],
+    "description": "Handles both frontend and backend development tasks."
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "requiredSkills": ["python", "sql", "machine learning", "pandas", "numpy", "scikit-learn", "data visualization", "statistics", "r", "tensorflow"],
+    "description": "Analyzes complex data sets to derive actionable insights."
+  },
+  {
+    "id": "devops-engineer",
+    "title": "DevOps Engineer",
+    "requiredSkills": ["docker", "kubernetes", "aws", "terraform", "jenkins", "ansible", "linux", "bash", "python", "git"],
+    "description": "Bridges the gap between development and operations through automation."
+  }
+]
